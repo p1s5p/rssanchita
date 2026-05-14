@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /insights/
+
+Disallow: /config/
+Disallow: /cache/
+Disallow: /process-contact.php
+Disallow: /?s=
+Disallow: /*?*
+
+# Sitemap Reference
+Sitemap: https://<?php echo $_SERVER['HTTP_HOST']; ?>/sitemap.xml
+
+# Bot Crawl Delay (Optional)
+Crawl-delay: 10

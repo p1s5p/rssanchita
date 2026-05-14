@@ -1,0 +1,10 @@
+# Cache
+cache/*.json
+cache/*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Config (optional - uncomment if you want to keep db credentials local)
+# config/db.php
